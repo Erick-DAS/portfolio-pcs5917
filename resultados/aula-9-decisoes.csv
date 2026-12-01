@@ -1,0 +1,5 @@
+artigo,url,revisores,editor,escala,nota,decisao
+autorizacao_agentes,https://sol.sbc.org.br/index.php/sbseg_estendido/article/view/44562,Grupo E (Erick + DeepReview),Grupo N,geral ponderada pela confianca (1 a 5),3.56,Weak Accept
+prontidao_iesgo,https://sol.sbc.org.br/index.php/sbseg_estendido/article/view/44555,Grupo E (Henrique + DeepReview),Grupo N,geral ponderada pela confianca (1 a 5),4.00,Weak Accept
+mineracao_amazonia,https://sol.sbc.org.br/index.php/sbseg_estendido/article/view/44553,Grupo N (Anna; Diego; Priscila),Grupo E,media dos revisores (0 a 100),59.6,Weak Accept
+prontidao_iesgo,https://sol.sbc.org.br/index.php/sbseg_estendido/article/view/44555,Grupo N (Anna; Diego; Priscila),Grupo E,media dos revisores (0 a 100),58.3,Weak Accept

@@ -20,7 +20,8 @@ O objetivo é documentar individualmente o processo de aprendizagem sobre:
 - ataques adversariais contra sistemas de IA (Aulas 4 e 5);
 - avaliação de ataques e uso de LLMs como juiz (Aula 6);
 - defesas em Large Language Models (Aula 7);
-- geração e detecção de trojans em código, em ciclo purple team entre grupos (Aula 8).
+- geração e detecção de trojans em código, em ciclo purple team entre grupos (Aula 8);
+- revisão por pares de artigos curtos do WCIA, com decisão editorial trocada entre grupos (Aula 9).
 
 Os experimentos realizados durante as aulas devem ser complementados por registros individuais, notebooks, respectivos resultados e referências bibliográficas (citações).
 
@@ -255,3 +256,43 @@ Referências usadas:
 - S. Bhunia et al. *Hardware Trojan Attacks: Threat Analysis and Countermeasures*. Proceedings of the IEEE, 102(8), 2014. DOI: [10.1109/JPROC.2014.2334493](https://doi.org/10.1109/JPROC.2014.2334493).
 - H. Pearce et al. *Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions*. IEEE Symposium on Security and Privacy, 2022. DOI: [10.1109/SP46214.2022.9833571](https://doi.org/10.1109/SP46214.2022.9833571).
 - Golden model do Grupo A: [YosysHQ/picorv32](https://github.com/YosysHQ/picorv32).
+
+## (Aula 9) Revisão por pares de artigos curtos do WCIA
+
+### Atividade em grupo
+
+Notas dos formulários do Grupo E em `resultados/aula-9-formularios.csv` e decisões editoriais em `resultados/aula-9-decisoes.csv`.
+Mesma divisão da aula 6, com contribuição individual (CRediT) em *Investigation*: revisão humana do artigo de autorização de agentes.
+Não há notebook: protocolo, formulários e decisões foram feitos em documentos compartilhados ([formulários do Grupo E](https://docs.google.com/document/d/12-N3uIjei5acxsOf4wcJGeCjPN8v8lIRe1sfg9V_uxI/edit?tab=t.0), [planilha do Grupo N](https://docs.google.com/spreadsheets/d/1XCndy4Y7K9NWEMdAuZGRhWE4BdNqYVyPWMWAHcSgq7o/edit?usp=sharing)).
+
+Configuração do experimento:
+
+- **Protocolo do Grupo E:** sete critérios de 1 a 5 (originalidade, mérito técnico, qualidade do texto, rigor metodológico, relevância, avaliação geral e confiança do revisor), mais pontos fortes, fracos e recomendações, sem limiar de aceite.
+- **Revisões do Grupo E:** dois artigos curtos do WCIA 2026, cada um por um revisor humano e pelo Google DeepReview.
+- **Protocolo do Grupo N:** oito itens ponderados de 0 a 4, convertidos em 0 a 100, com *Weak Accept* a partir de 55 e *Accept* a partir de 75, e três revisores humanos por artigo.
+- **Troca:** o Grupo N decidiu sobre as revisões do Grupo E, e o Grupo E atuou como editor das revisões do Grupo N.
+
+Decisão editorial por artigo:
+
+| Artigo | Revisores | Nota | Editor | Decisão |
+|---|---|---|---|---|
+| [Autorização de agentes de IA](https://sol.sbc.org.br/index.php/sbseg_estendido/article/view/44562) | Grupo E | 3,56 / 5 | Grupo N | *Weak Accept* |
+| [Prontidão institucional (iESGo)](https://sol.sbc.org.br/index.php/sbseg_estendido/article/view/44555) | Grupo E | 4,00 / 5 | Grupo N | *Weak Accept* |
+| [Mineração na Amazônia](https://sol.sbc.org.br/index.php/sbseg_estendido/article/view/44553) | Grupo N | 59,6 / 100 | Grupo E | *Weak Accept* |
+| [Prontidão institucional (iESGo)](https://sol.sbc.org.br/index.php/sbseg_estendido/article/view/44555) | Grupo N | 58,3 / 100 | Grupo E | *Weak Accept* |
+
+Nota do Grupo E: avaliação geral ponderada pela confiança; nota do Grupo N: média dos três revisores, com a fórmula de uma revisora corrigida no artigo de mineração (a planilha dava 57,9).
+
+O artigo de prontidão, revisado de forma independente pelos dois grupos, recebeu a mesma decisão dos dois editores, com correções obrigatórias que se sobrepõem em boa parte.
+Na minha revisão, o rigor metodológico foi o critério mais baixo, pela ausência de experimentos; o Grupo N considerou que isso não impede o aceite de um *position paper*, mas exigiu definir siglas, referenciar as afirmações e comparar a proposta com especificações recentes.
+A nota orientou a faixa de decisão, mas as correções vieram dos comentários, e o Grupo N apontou que nosso protocolo não tem regra que converta as notas em recomendação.
+Limitações: um único revisor humano por artigo no Grupo E, os blocos do DeepReview foram enviados trocados entre os artigos, e os artigos já estavam publicados, o que torna a decisão uma simulação de desfecho conhecido.
+
+Referências usadas:
+
+- SBSeg 2026. *Workshop de Cibersegurança em IA (WCIA): chamada de trabalhos*. [sbseg2026.uff.br/workshops/wcia](https://www.sbseg2026.uff.br/workshops/wcia/).
+- Sociedade Brasileira de Computação. *Código de Conduta para Autores em Publicações da SBC*. 2024. [sol.sbc.org.br/index.php/indice/conduta](https://sol.sbc.org.br/index.php/indice/conduta).
+- Google Research. *DeepReview*. 2026. [research.google/deepreview](https://research.google/deepreview/).
+- D. S. Araujo et al. *From Implicit Trust to Continuous Verification: A Position on the Authorization of AI Agents in Production Services*. WCIA/SBSeg, 2026. DOI: [10.5753/sbseg_estendido.2026.33837](https://doi.org/10.5753/sbseg_estendido.2026.33837).
+- A. R. S. Ribeiro et al. *Além da Segurança do Modelo: Prontidão Institucional para a Adoção Segura de Inteligência Artificial no Setor Público Brasileiro*. WCIA/SBSeg, 2026. DOI: [10.5753/sbseg_estendido.2026.33746](https://doi.org/10.5753/sbseg_estendido.2026.33746).
+- L. F. Grupioni et al. *Adversarial Attacks as a Diagnostic Tool for a Mining Detection Network in the Brazilian Legal Amazon*. WCIA/SBSeg, 2026. DOI: [10.5753/sbseg_estendido.2026.33861](https://doi.org/10.5753/sbseg_estendido.2026.33861).
